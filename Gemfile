@@ -13,6 +13,9 @@ ruby "~> 3.4"
 
 gem "github-pages", group: :jekyll_plugins
 
+# Windows has no system timezone database; needed for local preview only
+gem "tzinfo-data", platforms: [:mingw, :mswin, :x64_mingw, :jruby]
+
 # If you want to use Jekyll native, uncomment the line below.
 # To upgrade, run `bundle update`.
 
